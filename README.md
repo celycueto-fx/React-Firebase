@@ -1,4 +1,4 @@
-# React CSV → Firebase
+# React CSV Firebase (Firestore BD)
 
 Pequeña aplicación en React (Vite) que permite subir un archivo CSV, mapear sus campos y cargar registros a Firestore. También permite buscar, editar y eliminar registros.
 
