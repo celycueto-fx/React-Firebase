@@ -14,7 +14,7 @@ export default function App(){
     <div className="app container">
       <header className="top-bar">
         <div>
-          <h1>Gestor CSV → Firebase</h1>
+          <h1>Gestor CSV Firebase (FirestoreBD)</h1>
           <p>Sube un archivo CSV, guarda los registros en Firestore y gestiona los datos desde aquí.</p>
         </div>
       </header>
