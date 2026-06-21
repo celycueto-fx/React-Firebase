@@ -1,0 +1,59 @@
+body{ font-family: Inter, Arial, Helvetica, sans-serif; margin: 0; background: #f2f6fb; color: #1f2937; }
+*{ box-sizing: border-box }
+button{ cursor: pointer }
+.app{ max-width: 1100px; margin: 24px auto; padding: 0 16px }
+.top-bar{ display: flex; align-items: center; justify-content: space-between; padding: 24px 0 }
+.top-bar h1{ margin: 0; font-size: 32px }
+.top-bar p{ margin: 8px 0 0; color: #4b5563 }
+.panel{ background: #ffffff; border-radius: 18px; box-shadow: 0 20px 50px rgba(15, 23, 42, 0.08); margin-bottom: 24px; overflow: hidden }
+.panel-header{ display: flex; flex-wrap: wrap; align-items: flex-start; justify-content: space-between; gap: 12px; padding: 24px }
+.panel-body{ padding: 0 24px 24px }
+.panel-header h2{ margin: 0; font-size: 22px }
+.panel-header p{ margin: 6px 0 0; color: #4b5563 }
+.status{ color: #2563eb; margin-top: 10px }
+.upload-row, .search-row{ display: flex; flex-wrap: wrap; gap: 12px; align-items: center; margin: 16px 0 }
+.upload-row input, .search-row input{ border: 1px solid #d1d5db; border-radius: 12px; padding: 12px 14px; min-width: 180px; flex: 1; background: #f9fafb }
+.file-input-label{ display: inline-flex; align-items: center; gap: 10px; border: 1px dashed #93c5fd; border-radius: 12px; padding: 12px 16px; color: #2563eb; cursor: pointer; background: #eff6ff }
+.file-input-label input{ display: none }
+.primary-button, .secondary-button, .danger-button, .search-row button{ border: none; border-radius: 12px; padding: 12px 18px; transition: background .2s ease, transform .2s ease }
+.primary-button{ background: #2563eb; color: #fff; box-shadow: 0 10px 20px rgba(37, 99, 235, 0.18) }
+.secondary-button{ background: #f8fafc; color: #111827; border: 1px solid #d1d5db }
+.danger-button{ background: #dc2626; color: #fff }
+.primary-button:hover{ background: #1d4ed8; transform: translateY(-1px) }
+.secondary-button:hover{ background: #eef2ff; }
+.danger-button:hover{ background: #b91c1c }
+.meta{ color: #475569; margin-bottom: 12px }
+.success{ color: #16a34a; margin-top: 12px }
+.error{ color: #dc2626; margin-top: 12px }
+.preview{ margin-top: 18px }
+.preview h3{ margin: 0 0 12px }
+.table-wrapper{ position: relative; }
+.table-actions{ position: relative; z-index: 10; background: #ffffff; border-bottom: 1px solid #e5e7eb; padding: 16px 0; display: flex; flex-wrap: wrap; gap: 12px; align-items: center; justify-content: space-between }
+.table-actions .search-row{ margin: 0; width: 100%; }
+.table-actions .search-row input{ min-width: 0; }
+.table-scroll{ overflow-y: auto; max-height: 480px; position: relative; }
+table{ width: 100%; border-collapse: collapse; min-width: 700px; }
+th, td{ border: 1px solid #e5e7eb; padding: 14px 12px; text-align: left; }
+th{ background: #f8fafc; color: #374151; position: sticky; top: 0; z-index: 5; }
+th:last-child{ position: sticky; right: 0; z-index: 6; background: #f8fafc }
+td:last-child{ position: sticky; right: 0; z-index: 2; background: #ffffff }
+tbody tr:hover td:last-child{ background: #f8fafc }
+tbody tr:hover{ background: #f8fafc }
+.actions-cell{ display: flex; gap: 8px; flex-wrap: nowrap; position: sticky; right: 0; white-space: nowrap; align-items: center; height: 100%; }
+.icon-button{ border: none; background: none; cursor: pointer; font-size: 18px; padding: 6px 10px; border-radius: 8px; transition: background .2s ease, transform .2s ease; flex-shrink: 0; display: flex; align-items: center; justify-content: center; }
+.icon-button.edit{ color: #2563eb }
+.icon-button.edit:hover{ background: #dbeafe }
+.icon-button.delete{ color: #dc2626 }
+.icon-button.delete:hover{ background: #fee2e2 }
+.icon-button.save{ color: #16a34a }
+.icon-button.save:hover{ background: #dcfce7 }
+.icon-button.cancel{ color: #6b7280 }
+.icon-button.cancel:hover{ background: #f3f4f6 }
+
+.loading{ color: #2563eb; margin: 12px 0 }
+.divider{ height: 1px; background: #e5e7eb; margin: 24px 0 }
+@media (max-width: 780px){
+  .top-bar{ flex-direction: column; align-items: flex-start }
+  .upload-row, .search-row{ flex-direction: column }
+  .table-wrapper{ min-width: 0 }
+}
